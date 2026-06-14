@@ -1,0 +1,51 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [
+    "server",
+    "db",
+    "user"
+  ],
+  "dev_command": "pnpm run dev",
+  "env_vars": {
+    "DATABASE_URL": "mysql://4CJYVswnazT3iUa.84af87b4aac7:0KJNKa2RSy8qZ50U7Bff@gateway06.us-east-1.prod.aws.tidbcloud.com:4000/CdkFYFinYSCtBkEnutgfVF?ssl={\"rejectUnauthorized\":true}"
+  },
+  "experiments": [
+    "no_db_push"
+  ],
+  "git_remote": {
+    "repo_url": "s3://vida-prod-gitrepo/webdev-git/310519663628297650/CdkFYFinYSCtBkEnutgfVF",
+    "access_key_id": "ASIAZV3A2ECZCPKJXUZG",
+    "secret_access_key": "wdxZ+WsZnksX2zMZhRVpE1ZxD7AtCb15a6pIYuTw",
+    "session_token": "IQoJb3JpZ2luX2VjEHQaCXVzLWVhc3QtMSJHMEUCIQCZcvpoVEeGyA1nH9uIx78NiRclKiSzd0wnPqJK6xfjaQIgFVC+R4fm+3e04csLlg7Ng5lixUkpIVI0i/K0vNS+We4q9gMIPRAEGgw2NjUzODYwOTg4NjYiDOGIkN5sdxWVcX7eGirTAxrwzyAykhFPqLWP5sjBbzJckPIcrp1eIm0RaJqMVqYXZ9lZmWOBXW29yfmTaVTajPJr7n2rxtgWsMXBNaRIPbRVeRYxXMV9DSfDVKfHtCwkjE4ZsqdV9kHlLv3n8qfD9r1MCCTLZhknlT14SkymWwh5q2ZVatIwg85z4rD2DADdSFFKiKSrI64sl0BNSEOV3IQLmsvq0s/Ij/5yYzZYzhpuyAXbtm8rzvgyk9g0KiT1KF7a9tGLTUjWWsEmDvXybtmaI7VpK7PbDTtMT7i5wYmIq123pWDhRxK/Zt9MT+ePeWRxheXdB8VPdTfQjFpfeljgcVDXVd1CrkJ6njqMyknRhzlAnXg0XGUWtQqgXE9cnue4pNzuVHbAUrvZJnotHXDASkzPERa1ygKLopmEPx9wZSsDq1NDIKNw63WEFKLZXgEp/m059LR74re+2FOgL7p/0ovBm6R9QSj8ioV1xSic3+r1JkypR1O/49d6huz8w5hosXvFCvvT9Ep3UU82pvzR0fZ1RVVllxEfk4ZB3l4d1QIL4DPFVZm9wXRqQF2/dWHhqLF11hkf4FP1i9bdveBC23AT+eG8LuaT6a1u1R4ckeCeqSQZTzQGPMYsNv3eFpA4MM3JuNEGOp0BBu3fjuqAnpjDiaMDMt4FhDuEDvbc74s/mym0HhiPKH22pWA3HYphuBTIAnYRjfT8GGTMtJpFkqi6xw/cRolOF00NW0Iy2R7TJqgsDOXMpAjx/S+YjeTeDOfxxk0FRQr1yRRsTgCNBooK5xG2ZNrNCkKA7qydrwXKrR0hzecRvO+EMhMQjOLLkiNwm9QEihlCFX6vrvh2owgBXDB3nA==",
+    "expiration": "2026-06-14T15:49:33.000Z"
+  },
+  "name": "nexus-voice-router",
+  "path": "/home/ubuntu/nexus-voice-router",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "8ywtPsEMdxTmgAyMjVE8qY",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "EXPO_APP_QR_URL": "exps://8081-if5r7i3ko0btfd6eseqsw-ec408c2d.sg1.manus.computer",
+    "EXPO_PACKAGER_PROXY_URL": "https://8081-if5r7i3ko0btfd6eseqsw-ec408c2d.sg1.manus.computer",
+    "EXPO_PUBLIC_API_BASE_URL": "https://3000-if5r7i3ko0btfd6eseqsw-ec408c2d.sg1.manus.computer",
+    "EXPO_PUBLIC_OAUTH_PORTAL_URL": "https://manus.im",
+    "EXPO_PUBLIC_OAUTH_SERVER_URL": "https://api.manus.im",
+    "EXPO_PUBLIC_OWNER_NAME": "Shaheer Rizwan",
+    "EXPO_PUBLIC_OWNER_OPEN_ID": "m9sZsFhzwwTvCqTYdTnqat",
+    "JWT_SECRET": "KVSwfit7qZKf7GXbRisduF",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Shaheer Rizwan",
+    "OWNER_OPEN_ID": "m9sZsFhzwwTvCqTYdTnqat",
+    "REACT_NATIVE_PACKAGER_HOSTNAME": "8081-if5r7i3ko0btfd6eseqsw-ec408c2d.sg1.manus.computer",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "785b4183-6d31-47fb-b006-40eb67fb75ba",
+    "VITE_APP_ID": "CdkFYFinYSCtBkEnutgfVF",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Nexus Voice Router",
+    "VITE_FRONTEND_FORGE_API_KEY": "2vTytn5VpZowxz9ZeZrGL6",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "app",
+  "test_command": "pnpm test"
+}
